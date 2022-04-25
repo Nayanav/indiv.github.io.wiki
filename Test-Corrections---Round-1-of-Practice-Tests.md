@@ -19,7 +19,7 @@ Online newspapers are usually run out in the open, in that the people who create
 Removing the connections between C and F and between F and H will prevent devices A and F from communicating.
 
 
-# Test 2: 
+# Test 2: 30/50 
 <img width="494" alt="image" src="https://user-images.githubusercontent.com/34925114/165137100-640b8760-576a-4b74-85c8-a904cae7afda.png">
 
 The digital divide describes the differences in access to computing devices and the Internet. Requiring job applicants to apply online serves only individuals who already have access to computing devices and the Internet. It does not help reduce the divide.
